@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "codigo": 193,
-  "url": "https://github.com/Voltaicspa2026/kuyda-actualizaciones/releases/download/v193/kuyda-hub-tv.apk",
-  "notas": "Seguridad: tres funciones de prueba internas ahora solo responden al tecnico por cable, ninguna otra app puede usarlas. Sin cambios visibles.",
-  "obligatoria": false
+    "version":  "1.0.0",
+    "codigo":  194,
+    "url":  "https://github.com/Voltaicspa2026/kuyda-actualizaciones/releases/download/v194/kuyda-hub-tv.apk",
+    "notas":  "Cuando una pantalla se cambia de casa, los avisos que llegan mientras se ve otra app (Netflix, YouTube) ahora salen en la casa nueva al tiro, sin esperar a que se reinicie el televisor.",
+    "obligatoria":  false
 }
