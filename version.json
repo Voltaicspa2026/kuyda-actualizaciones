@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "codigo": 192,
-  "url": "https://github.com/Voltaicspa2026/kuyda-actualizaciones/releases/download/v192/kuyda-hub-tv.apk",
-  "notas": "Si llega un aviso de panico mientras la tele estaba apagada o la app detenida, ahora igual aparece en pantalla cuando vuelve. Un aviso que ya se vio no se repite.",
-  "obligatoria": true
+  "codigo": 193,
+  "url": "https://github.com/Voltaicspa2026/kuyda-actualizaciones/releases/download/v193/kuyda-hub-tv.apk",
+  "notas": "Seguridad: tres funciones de prueba internas ahora solo responden al tecnico por cable, ninguna otra app puede usarlas. Sin cambios visibles.",
+  "obligatoria": false
 }
